@@ -11,7 +11,7 @@ your own LLM and voice.
 - **Private by design.** Faces render on the device. The SDK sends Yoob only what is listed under [Network](#network):
   conversation audio goes through Yoob only in full mode.
 
-Requires iOS 18 or later and Xcode 26 or later. The current preview release is 0.7.5; see [Changes in 0.7.5](#changes-in-075), [0.7.4](#changes-in-074), [0.7.3](#changes-in-073), [0.7.2](#changes-in-072), [0.7.1](#changes-in-071), [0.7.0](#changes-in-070), [0.6.1](#changes-in-061), [0.6.0](#changes-in-060), [0.5.0](#changes-in-050), [0.4.1](#changes-in-041) and [0.4.0](#changes-in-040) if you are upgrading.
+Requires iOS 18 or later and Xcode 26 or later. The current preview release is 0.7.6; see [Changes in 0.7.6](#changes-in-076), [0.7.5](#changes-in-075), [0.7.4](#changes-in-074), [0.7.3](#changes-in-073), [0.7.2](#changes-in-072), [0.7.1](#changes-in-071), [0.7.0](#changes-in-070), [0.6.1](#changes-in-061), [0.6.0](#changes-in-060), [0.5.0](#changes-in-050), [0.4.1](#changes-in-041) and [0.4.0](#changes-in-040) if you are upgrading.
 
 ## Install
 
@@ -24,7 +24,7 @@ https://github.com/Yoob-com/yoob-ios-sdk-spm
 or add it to `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Yoob-com/yoob-ios-sdk-spm", from: "0.7.5")
+.package(url: "https://github.com/Yoob-com/yoob-ios-sdk-spm", from: "0.7.6")
 ```
 
 Set your app's deployment target to iOS 18 or later: Xcode adds the package to an app with a lower one and only warns
@@ -403,6 +403,10 @@ If it says you are not a member, make your organization membership public or ask
   4. Open full-mode sessions only for users who may talk: each one reserves credit for a conversation.
   5. Build the request body yourself. Don't pass fields from the app through to Yoob.
   6. Keep the key in the server's environment, and return Yoob's response without logging tokens.
+
+## Changes in 0.7.6
+
+- **Cleaner chins.** Valentina, Santiago, Julien and Linda keep a clean jaw line while they talk.
 
 ## Changes in 0.7.5
 
